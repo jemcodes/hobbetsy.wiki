@@ -21,7 +21,8 @@
 | image       | text         | not null              |
 | price       | float        | not null              |
 | description | text         | not null              |
-| lore        | varchar(255) |                       |
+| lore        | text         |                       |
+| category_id | integer      |                       |
 | createdAt   | timestampz   | not null              |
 | updatedAt   | timestampz   | not null              |
 
@@ -51,7 +52,7 @@
 | column      | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| category    | varchar(50)  | not null              |
+| category    | varchar(255) | not null              |
 | product_id  | integer      | not null              |
 | createdAt   | timestampz   | not null              |
 | updatedAt   | timestampz   | not null              |
@@ -60,7 +61,6 @@
 | column      | data type    | details               |
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
-| favorited   | boolean      | not null              |
 | user_id     | integer      | not null              |
 | product_id  | integer      | not null              |
 | createdAt   | timestampz   | not null              |
