@@ -55,7 +55,7 @@ As a logged-in user I want to be able to view a feed of available products.
 ## Shopping Cart
 
 As a logged-in user I want to be able to interact with my shopping cart.
-* When I'm viewing the/cart page:
+* When I'm viewing the /cart page:
     * I would like to be able to click a Remove From Cart button 
         * So that I can delete items from my cart.
     * I would like to be able to click a Checkout button
