@@ -53,7 +53,6 @@
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
 | category    | varchar(255) | not null              |
-| product_id  | integer      | not null              |
 | createdAt   | timestampz   | not null              |
 | updatedAt   | timestampz   | not null              |
 
