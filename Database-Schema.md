@@ -18,7 +18,7 @@
 |-------------|--------------|-----------------------|
 | id          | integer      | not null, primary key |
 | title       | varchar(255) | not null              |
-| image       | varchar(255) | not null              |
+| image       | text         | not null              |
 | price       | float        | not null              |
 | description | text         | not null              |
 | lore        | varchar(255) |                       |
