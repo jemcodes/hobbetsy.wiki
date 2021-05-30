@@ -90,14 +90,14 @@ As a logged in user I want to be able to look up an individual product by its na
     * I would like to be able to click on the desired product
         * So that I am redirected to the selected product page
 
-## Bonus: Categories
+## Categories - Future Implementation 
 
 As a logged-in user I want to be able to see a list of categories
 * When I am browsing 
     * I would like to be able to click on a category
         * So that I can find related products.
 
-## Bonus: Favorites
+## Favorites - Future Implementation 
 
 As a logged-in user I want to be able to favorite a product listing.
 * When I click to like a product
