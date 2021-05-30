@@ -29,7 +29,7 @@
  - DELETE `/api/products/:id/reviews/:id`  ⇒ allows the user to delete their review/rating
 
 
-## Favorites
+## Favorites - Future Implementation
 
  - POST `/api/favorites`  ⇒ allows user add a product to their favorites list
 
